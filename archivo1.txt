@@ -1,4 +1,5 @@
-Linea 1 rama main
+Linea  rama main
+cambio conflicto
 Linea 2
 Linea 3
 Linea 4
